@@ -1,11 +1,8 @@
-# CTFL Quest — Academia de QA
-Projeto extensionista UNINTER. Abra index.html em um navegador moderno ou execute `python -m http.server 8080` nesta pasta e visite http://localhost:8080.
+# CTFL Quest 3.1 | Everaldo Barros - EB
+Projeto extensionista UNINTER. Abra index.html ou publique os arquivos na raiz do GitHub Pages.
 
-- questions.js: banco original de 120 questões, seis módulos, explicações e referências.
-- app.js: sessões, XP, combos, revisão, simulado, conquistas e persistência local.
-- styles.css: interface responsiva, impressão e redução de movimento.
-- index.html: estrutura sem dependências externas.
+Banco original preservado com identificadores estáveis e novos exercícios autorais, incluindo variantes numéricas geradas por regras. Questões novas têm referência de seção e classificação cognitiva indicativa. O progresso V2 é mantido no mesmo navegador e endereço. Simulado de 40 questões, 60 minutos, distribuição 8/6/4/11/9/2, quatro alternativas, aprovação 26/40 e certificado simbólico 36/40. Treinos priorizam questões ainda não vistas, em blocos de até 20. Laboratório, flashcards e links oficiais disponíveis na tela inicial.
 
-Missão rápida: 10 questões. Módulos: 20 questões. Simulado: 40 questões aleatórias, 60 minutos, aprovação de referência 26/40, certificado simbólico a partir de 36/40. O simulado usa cinco alternativas do banco original e não reproduz necessariamente a distribuição ou formato oficial. Feedback do simulado somente ao final. Progresso salvo no navegador, sem servidor ou login; versão nova usa chave própria e não migra progresso antigo. XP é acumulativo inclusive em repetições. Sair encerra a rodada. Certificado pode ser impresso ou salvo em PDF pelo navegador.
+Fonte pública: https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/ . Os materiais privados do curso foram consultados para identificar tópicos e não são distribuídos. Os simulados oficiais não foram copiados. Questões legadas não passaram por revisão individual completa. Não é certificação oficial.
 
-Banco autoral preservado do projeto original, baseado no ISTQB CTFL Syllabus v4.0.1, CC BY 4.0: https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/ . Não é produto oficial nem substitui a certificação. Licença original mantida.
+Identidade visual EB aplicada ao cabeçalho, painel, telas de estudo, rodapé e certificado. Monograma recortado da imagem fornecida pelo titular; sem elementos comerciais. Banco e armazenamento local mantidos.
