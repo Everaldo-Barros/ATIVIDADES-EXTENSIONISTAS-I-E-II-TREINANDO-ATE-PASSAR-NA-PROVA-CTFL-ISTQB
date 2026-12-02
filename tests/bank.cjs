@@ -1,0 +1,4 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const context=vm.createContext({});
+vm.runInContext(fs.readFileSync('questions.js','utf8')+'\n'+fs.readFileSync('extra.js','utf8')+'\n'+fs.readFileSync('app.js','utf8').split('const shuffle=')[0].replace("const $=id=>document.getElementById(id), screen=$('screen');",'')+'\nthis.bankResult=bank;this.moduleResult=modules;',context);
+const b=context.bankResult;assert.equal(b.length,400);assert.equal(new Set(b.map(q=>q.id)).size,400);for(const q of b){assert.equal(q.options.length,4,q.id);assert(q.correct>=0&&q.correct<4,q.id);assert(q.text&&q.explanation,q.id)};context.moduleResult.forEach((m,i)=>assert(b.filter(q=>q.module===m.id).length>=[8,6,4,11,9,2][i]));console.log('400 questões, IDs, alternativas, gabaritos e disponibilidade por módulo: OK');console.log('Alternativas repetidas:',b.filter(q=>new Set(q.options).size!==4).map(q=>q.id));
