@@ -1,6 +1,6 @@
 'use strict';
 const publicURL='https://everaldo-barros.github.io/ATIVIDADES-EXTENSIONISTAS-I-E-II-TREINANDO-ATE-PASSAR-NA-PROVA-CTFL-ISTQB/';
-const config={feedbackURL:''}; // URL pública do formulário, configurada pelo responsável.
+const config={feedbackURL:'https://docs.google.com/forms/d/e/1FAIpQLSeJ3yInVa-eBRHc3Pn-7u5e2EBirm5RtGRdfQveddxpUd8oNg/viewform'}; // URL pública do formulário, configurada pelo responsável.
 const communityKey='ctflCommunityV4';
 let community=read(communityKey,{attempts:[],feedback:[]});
 const persistCommunity=()=>{try{localStorage.setItem(communityKey,JSON.stringify(community));return true}catch{return false}};
