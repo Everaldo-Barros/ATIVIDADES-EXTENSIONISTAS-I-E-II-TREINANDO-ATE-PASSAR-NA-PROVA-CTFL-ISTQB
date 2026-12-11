@@ -1,1 +1,30 @@
- .participacao{max-width:1100px;margin:1rem auto;padding:1rem;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink)}.participacao-links{display:flex;flex-wrap:wrap;gap:.65rem;margin:.8rem 0}.participacao-links a{display:inline-flex;align-items:center;padding:.7rem 1rem;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none}.participacao-links a.primary{color:var(--primary-ink)}.participacao small{color:var(--muted)}#ctfl-share-dialog a{display:block;margin:.7rem 0}#ctfl-share-dialog input{width:100%;padding:.5rem} .report-frame{width:100%;min-height:680px;border:1px solid var(--line);border-radius:12px}
+/* Layout integrado, sem alterar a lógica de estudos. */
+#screen, body > main {width:100%;max-width:1100px;margin-inline:auto;min-width:0;min-height:0;}
+body{overflow-wrap:break-word;}
+.hud{min-width:0;}
+.participacao{margin:1rem 0 0;padding:clamp(16px,3vw,26px);border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink)}
+.participacao strong{font-size:1.15rem;}
+.participacao-links{display:flex;flex-wrap:wrap;gap:.65rem;margin:.8rem 0}
+.participacao-links a{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border:1px solid var(--line);border-radius:14px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--button)}
+.participacao-links a.primary{background:var(--primary);color:var(--primary-ink);border-color:var(--primary)}
+.participacao-links a:hover{border-color:var(--mint)}
+.participacao small{color:var(--muted)}
+#ctfl-share-dialog a{display:block;margin:.7rem 0}#ctfl-share-dialog input{width:100%;padding:.5rem}
+.report-frame{width:100%;min-height:680px;border:1px solid var(--line);border-radius:12px}
+@media(max-width:600px){#screen,body>main{padding-inline:16px}.participacao-links>*{flex:1 1 100%;text-align:center}.hud{max-width:100%}.theme-control{flex-wrap:wrap}}
+@media print{.participacao{display:none!important}}
+
+/* 4.1.2: grade exclusiva das missões e ações comunitárias. */
+.mission-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mission-grid .tile{display:flex;flex-direction:column;align-items:stretch;text-align:left;min-width:0}
+.mission-grid .tile .bar{margin-top:auto}
+.participacao h3{margin:0 0 .5rem}.participacao p{margin:.5rem 0}
+.participacao-links > a,.participacao-links > button,.report-actions > a{font:inherit;font-weight:700;min-height:48px;padding:12px 18px;border-radius:14px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid var(--line)}
+.participacao-links > a:not(.primary),.report-actions > a:not(.primary){background:var(--button);color:var(--ink)}
+.report-page > main{max-width:1100px;padding:clamp(16px,3vw,32px)}
+.report-page h1{font-size:clamp(1.8rem,4vw,3rem);line-height:1.15;margin:1rem 0}
+.report-brand{display:flex;align-items:center;gap:12px}.report-brand img{width:56px;height:auto}
+.report-actions{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+.report-frame{display:block;width:100%;height:1200px;min-height:75vh;border:1px solid var(--line);border-radius:12px}
+@media(max-width:850px){.mission-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.mission-grid{grid-template-columns:1fr}.report-actions>a{flex:1 1 100%}.report-frame{height:1450px}}

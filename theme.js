@@ -14,6 +14,7 @@
   media.addEventListener('change', () => { if (selected === 'system') apply(); });
   document.addEventListener('DOMContentLoaded', () => {
     const control = document.getElementById('theme');
+    if (!control) return;
     control.value = selected;
     control.addEventListener('change', () => {
       if (!choices.includes(control.value)) return;
