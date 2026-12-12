@@ -1,4 +1,4 @@
-# CTFL Quest 4.1.2 Community Edition | Everaldo Barros - EB
+# CTFL Quest 4.1.3 Community Edition | Everaldo Barros - EB
 Projeto extensionista UNINTER. Abra index.html ou publique os arquivos na raiz do GitHub Pages.
 
 Banco original preservado com identificadores estáveis e novos exercícios autorais, incluindo variantes numéricas geradas por regras. Questões novas têm referência de seção e classificação cognitiva indicativa. O progresso V2 é mantido no mesmo navegador e endereço. Simulado de 40 questões, 60 minutos, distribuição 8/6/4/11/9/2, quatro alternativas, aprovação 26/40 e certificado simbólico 36/40. Treinos priorizam questões ainda não vistas, em blocos de até 20. Laboratório, flashcards e links oficiais disponíveis na tela inicial.
@@ -22,3 +22,8 @@ O formulário e o relatório agregado estão configurados. A página avaliacoes.
 
 ### Revisão 4.1.2
 Grade de missões responsiva (3/2/1 colunas), identificação da avaliação local, área comunitária integrada e relatório ampliado com marca EB. URLs e regras de negócio preservadas.
+
+### Revisão 4.1.3
+- Proteção dos atalhos durante feedback e diálogos; bloqueio de repetição de Enter.
+- Movimento reduzido sem deslocamento de botões.
+- Metadados e versão atualizados.
